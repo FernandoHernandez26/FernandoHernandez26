@@ -19,9 +19,9 @@ Eclipse · IntelliJ IDEA · Visual Studio Code · MySQL Workbench · Git · GitH
 ## 🚀 Proyectos destacados
 
 
-- **Proyecto 1** — Descripción breve del proyecto.  
-- **Proyecto 2** — Descripción breve del proyecto.  
-- **Proyecto 3** — Descripción breve del proyecto.
+- **Proyecto 1** — 
+- **Proyecto 2** —   
+- **Proyecto 3** — 
 
 ---
 
