@@ -16,15 +16,6 @@ Eclipse · IntelliJ IDEA · Visual Studio Code · MySQL Workbench · Git · GitH
 
 ---
 
-## 🚀 Proyectos destacados
-
-
-- **Proyecto 1** — 
-- **Proyecto 2** —   
-- **Proyecto 3** — 
-
----
-
 ## 🎯 Áreas que me interesan
 
 - Desarrollo multiplataforma  
